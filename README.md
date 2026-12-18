@@ -18,4 +18,4 @@ python3 -P -s main.py
 The program is deterministic, uses only the standard library, and makes
 no network or model calls.
 
-<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
+<sub>Entered on [make.fun](https://make.fun/r/yyra59b6?ref=yyra59b6)</sub>
